@@ -1,3 +1,5 @@
+Below is a high-level sketch of changes we plan to make to https://science.mozilla.org. Please get in touch if you'd like to contribute!
+
 ## 2016 Q4
 
 ### Blog Improvements
@@ -13,8 +15,6 @@
 
 
 ## 2017 H1
-
-Below is a high-level sketch of changes we plan to make to https://science.mozilla.org. Please get in touch if you'd like to contribute!
 
 Start the year with a small user research project to evaluate areas for improvement that will create the most impact (details TBD)
 
